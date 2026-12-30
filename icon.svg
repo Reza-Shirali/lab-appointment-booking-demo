@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 260" fill="#1262e7">
+          <path
+            fill-rule="evenodd"
+            d="M10 97H52V124Q52 144 72 144H139Q148 144 148 135V97H189V139Q189 144 194 144H254Q270 144 284 131L296 119L271 107Q263 102 256 110L234 134L206 110L230 81Q251 56 283 69L336 93H365V133H336V139Q336 144 341 144H378Q383 144 383 139V97H424V115L474 86C510 67 551 95 551 134C551 164 528 188 498 188H446Q424 188 408 172Q396 188 377 188H341Q316 188 306 162Q279 188 248 188H191Q178 188 167 179Q156 188 139 188H71C37 188 10 161 10 127Z M455 144H497C519 144 509 112 491 122Z"
+          />
+          <g
+            fill="#0ab7c5"
+            stroke="#0ab7c5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M77 21C71 34 56 46 56 57A21 21 0 0 0 98 57C98 46 83 34 77 21Z" />
+            <path
+              d="M67 56Q67 65 76 67"
+              stroke="white"
+              fill="none"
+              stroke-width="5"
+            />
+            <path
+              d="M111 25H157M116 25V67Q116 74 123 74H145Q152 74 152 67V25"
+              fill="none"
+              stroke-width="8"
+            />
+            <path d="M116 52Q125 46 134 52T152 52V70H116Z" />
+            <path d="M117 39H127" stroke-width="5" />
+            <path
+              d="M39 223H72L82 190L99 248L110 223H136"
+              fill="none"
+              stroke-width="12"
+            />
+          </g>
+          <g
+            transform="translate(431 132) rotate(-29)"
+            fill="none"
+            stroke-linecap="round"
+          >
+            <path
+              d="M5 -8V8M26 -7V7M36 -10V10M46 -6V6M67 -7V7M77 -10V10"
+              stroke="#bbfffa"
+              stroke-width="4"
+            />
+            <path
+              d="M0 -11C18 -11 18 11 36 11S59 -11 77 -11Q87 -11 93 -4"
+              stroke="var(--strand, #19e4d1)"
+              stroke-width="7"
+            />
+            <path
+              d="M0 11C18 11 18 -11 36 -11S59 11 77 11Q87 11 93 4"
+              stroke="var(--strand-alt, white)"
+              stroke-width="6"
+            />
+          </g>
+        </svg>

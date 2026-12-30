@@ -1,0 +1,13 @@
+Insurer logos resized to PNG with white padding. No endorsement implied.
+IHIO by ihio, https://commons.wikimedia.org/wiki/File:Ihiologo.svg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Tamin by Behnam N, https://commons.wikimedia.org/wiki/File:Tamin_logo.svg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ (same license for the PNG).
+
+
+Insurance artwork resized for display (WebP):
+36 insurance images from https://logofile.ir/bimeh/
+Sina and Toseei: PersianLabs icons, MIT, see insurers/LICENSE.txt
+https://github.com/persianlabs/icons/tree/main/packages/icons/assets/insurance/color
+SOS: https://almahdilab.com/contract-party-insurances/
+Armed Forces and National Oil: https://tabeshcenter.com/wp-content/uploads/2023/12/ (nirohaye-mosalah.png, meli-naft.png)
