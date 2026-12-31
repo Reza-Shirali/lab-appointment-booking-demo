@@ -1,5 +1,5 @@
-:HL["/lab-appointment-booking-demo/_next/static/css/80f909cc03763931.css","style"]
-:HL["/lab-appointment-booking-demo/_next/static/css/42b52c65af0408a6.css","style"]
+:HL["/lab-appointment-booking-demo/_next/static/css/9531afcf1d15cb36.css","style"]
+:HL["/lab-appointment-booking-demo/_next/static/css/284343eb9c06f389.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"route","t":"d","k":"services","s":["_not-found","_global-error","icon.svg"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"QS1P-Li77No9nszYyU5js","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"atBoPnj6WSxZiE_Wy2Ft0","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
